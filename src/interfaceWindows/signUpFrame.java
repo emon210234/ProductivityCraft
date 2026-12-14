@@ -14,6 +14,7 @@ public class signUpFrame extends javax.swing.JFrame {
         initComponents();
         loginFrame = new logInFrame(this);
         registeredUsers = new HashMap<>();
+        signupController = new signupController();
     }
     
     @SuppressWarnings("unchecked")

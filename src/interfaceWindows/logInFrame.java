@@ -205,7 +205,7 @@ public class logInFrame extends javax.swing.JFrame {
     }//GEN-LAST:event_logUserFieldActionPerformed
 
     private void logExitButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_logExitButtonActionPerformed
- 
+        System.exit(0);
     }//GEN-LAST:event_logExitButtonActionPerformed
 
     private void logButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_logButtonActionPerformed
