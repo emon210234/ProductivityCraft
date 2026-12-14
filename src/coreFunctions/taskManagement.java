@@ -31,7 +31,6 @@ public class taskManagement extends JPanel {
         createTableModel();
         createTable();
         createButtons();
-        addActionListeners();
         loadTasksFromFile();
         guiManager = new taskInterface();
         fileHandler = new taskData();
@@ -83,12 +82,6 @@ public class taskManagement extends JPanel {
         deleteButton.setBackground(new Color(255, 0, 0));
         sortButton.setBackground(new Color(0, 191, 255));
         start.setBackground(new Color(255, 140, 0));
-    }
-
-    private void addActionListeners() {
-        addButton.addActionListener(e -> addTask());
-        deleteButton.addActionListener(e -> deleteTask());
-        sortButton.addActionListener(e -> sortTasks());
     }
 
     private void addTask() {
