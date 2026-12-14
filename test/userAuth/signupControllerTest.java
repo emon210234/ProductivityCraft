@@ -9,7 +9,7 @@ public class signupControllerTest {
     @Test
     public void testSaveUserInfo() {
         // Create an instance of signupController with a stub userFile
-        signupController Controller = new signupController();
+        signupController Controller = new signupController(new StubUserFile());
 
         // Define test data
         String userName = "testUser";
