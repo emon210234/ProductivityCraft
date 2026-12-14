@@ -242,6 +242,14 @@ public class logInFrame extends javax.swing.JFrame {
         return user;
     }
     public static void main(String args[]) {
+        // First run: start with empty data files so nothing fails to load
+        for (String file : new String[]{"users.txt", "tasks.txt", "income.txt", "expenses.txt"}) {
+            try {
+                new java.io.File(file).createNewFile();
+            } catch (java.io.IOException e) {
+                e.printStackTrace();
+            }
+        }
         signUpFrame signUpPage = new signUpFrame();
         logInFrame loginFrameInstance = new logInFrame(signUpPage);
         /* Set the Nimbus look and feel */
