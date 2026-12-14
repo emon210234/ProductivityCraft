@@ -25,10 +25,11 @@ public class budgetTrack extends JPanel {
         initializeTables();
         initializeButtons();
         initializePanels();
-        updateTotalLabels();
         guiManager = new budgetTrackInterface();
         fileHandler = new budgetData();
         fileHandler.loadData(incomeTableModel, INCOME_FILE_PATH);
+        fileHandler.loadData(expenseTableModel, EXPENSE_FILE_PATH);
+        updateTotalLabels();
     }
 
     private void initializeTables() {
