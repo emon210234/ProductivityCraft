@@ -1,2 +1,0 @@
-truck,400
-hello,20

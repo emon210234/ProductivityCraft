@@ -1,0 +1,12 @@
+# Build output (NetBeans and build scripts)
+build/
+dist/
+
+# Per-user NetBeans settings
+nbproject/private/
+
+# Data the app writes at runtime
+users.txt
+tasks.txt
+income.txt
+expenses.txt
